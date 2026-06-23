@@ -1,0 +1,10 @@
+apiVersion: v1
+kind: mold
+name: agg
+version: 0.1.0
+description: "Aggregator mold whose only content is a subpath dependency on the leaf mold (caret range matches leaf's INTERNAL version, not its prefixed tag)."
+author:
+  name: kriscoleman
+dependencies:
+  - mold: github.com/kriscoleman/ailloy-smelt-subpath-repro//molds/leaf
+    version: "^0.1.0"

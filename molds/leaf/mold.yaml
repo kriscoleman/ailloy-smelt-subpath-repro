@@ -1,0 +1,7 @@
+apiVersion: v1
+kind: mold
+name: leaf
+version: 0.1.0
+description: "Leaf mold: a single skill, released under a prefixed tag whose number differs from this internal version."
+author:
+  name: kriscoleman
